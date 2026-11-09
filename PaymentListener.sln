@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{B31D6065-D8D5-41DA-9C9F-8C400A1FD425}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentListener", "src\PaymentListener\PaymentListener.csproj", "{7F9701DF-9B39-47E3-B717-599714A9BEF4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{04792EF9-6E92-467E-BCE4-8993E7B5E103}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PaymentListener.Tests", "tests\PaymentListener.Tests\PaymentListener.Tests.csproj", "{DE7936FA-4B5C-4A5A-BEE1-92A6ABD4FB5B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7F9701DF-9B39-47E3-B717-599714A9BEF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7F9701DF-9B39-47E3-B717-599714A9BEF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7F9701DF-9B39-47E3-B717-599714A9BEF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7F9701DF-9B39-47E3-B717-599714A9BEF4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE7936FA-4B5C-4A5A-BEE1-92A6ABD4FB5B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE7936FA-4B5C-4A5A-BEE1-92A6ABD4FB5B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE7936FA-4B5C-4A5A-BEE1-92A6ABD4FB5B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE7936FA-4B5C-4A5A-BEE1-92A6ABD4FB5B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7F9701DF-9B39-47E3-B717-599714A9BEF4} = {B31D6065-D8D5-41DA-9C9F-8C400A1FD425}
+		{DE7936FA-4B5C-4A5A-BEE1-92A6ABD4FB5B} = {04792EF9-6E92-467E-BCE4-8993E7B5E103}
+	EndGlobalSection
+EndGlobal
