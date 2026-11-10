@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "task-event.schema.json",
+  "title": "Repository AI Task Event",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "eventId",
+    "timestampUtc",
+    "repository",
+    "agentName",
+    "taskType",
+    "sdlcPhase",
+    "executionMs",
+    "success",
+    "confidence",
+    "humanAccepted",
+    "estimatedCost",
+    "knowledgeGapDetected"
+  ],
+  "properties": {
+    "eventId": {
+      "type": "string",
+      "format": "uuid"
+    },
+    "timestampUtc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "repository": {
+      "type": "string",
+      "minLength": 1
+    },
+    "userHash": {
+      "type": "string"
+    },
+    "agentName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "agentVersion": {
+      "type": "string"
+    },
+    "skillName": {
+      "type": "string"
+    },
+    "taskType": {
+      "type": "string",
+      "enum": [
+        "BACKLOG_REFINEMENT",
+        "USER_STORY_GENERATION",
+        "AC_GENERATION",
+        "ESTIMATION_ASSISTANCE",
+        "ADR_GENERATION",
+        "ARCHITECTURE_REVIEW",
+        "SEQUENCE_DIAGRAM",
+        "COMPONENT_DESIGN",
+        "CODE_GENERATION",
+        "REFACTORING",
+        "BUG_FIX",
+        "FEATURE_IMPLEMENTATION",
+        "UNIT_TEST_GENERATION",
+        "TEST_ANALYSIS",
+        "E2E_TEST_GENERATION",
+        "PERFORMANCE_TESTING",
+        "PR_REVIEW",
+        "SECURITY_REVIEW",
+        "QUALITY_REVIEW",
+        "ROOT_CAUSE_ANALYSIS",
+        "INCIDENT_RESPONSE",
+        "LOG_ANALYSIS",
+        "RUNBOOK_ASSISTANCE",
+        "RELEASE_NOTES",
+        "TECHNICAL_DOCUMENTATION",
+        "USER_GUIDE"
+      ]
+    },
+    "sdlcPhase": {
+      "type": "string",
+      "enum": [
+        "REQUIREMENTS",
+        "DESIGN",
+        "DEVELOPMENT",
+        "TESTING",
+        "REVIEW",
+        "OPERATIONS",
+        "DOCUMENTATION"
+      ]
+    },
+    "executionMs": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "success": {
+      "type": "boolean"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "humanAccepted": {
+      "type": "boolean"
+    },
+    "estimatedCost": {
+      "type": "number",
+      "minimum": 0
+    },
+    "knowledgeGapDetected": {
+      "type": "boolean"
+    }
+  }
+}

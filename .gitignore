@@ -1,2 +1,9 @@
 [Bb]in/
 [Oo]bj/
+
+.ai/telemetry.db
+.ai/events/
+.ai/reports/
+.ai/value-measurement-plugin-state.json
+.ai/value-measurement-plugin-state.json.lock
+.ai/value-measurement-plugin-state.json.*.tmp

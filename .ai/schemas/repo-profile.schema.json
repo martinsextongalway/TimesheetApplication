@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "repo-profile.schema.json",
+  "title": "Repository AI Profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "repositoryName",
+    "repositoryType",
+    "primaryLanguage",
+    "framework",
+    "team",
+    "createdDate",
+    "lastUpdated"
+  ],
+  "properties": {
+    "repositoryName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "repositoryType": {
+      "type": "string",
+      "minLength": 1
+    },
+    "primaryLanguage": {
+      "type": "string",
+      "minLength": 1
+    },
+    "framework": {
+      "type": "string",
+      "minLength": 1
+    },
+    "team": {
+      "type": "string",
+      "minLength": 1
+    },
+    "createdDate": {
+      "type": "string",
+      "format": "date"
+    },
+    "lastUpdated": {
+      "type": "string",
+      "format": "date"
+    },
+    "userHash": {
+      "type": "string"
+    }
+  }
+}

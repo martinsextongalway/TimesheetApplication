@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "telemetryEnabled": true,
+  "retentionDays": 365,
+  "storePrompts": false,
+  "storeCode": false,
+  "anonymiseUser": false,
+  "generateWeeklyReports": true,
+  "generateMonthlyReports": true
+}
